@@ -1,153 +1,190 @@
 <!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Portfolio IA (L3)</title>
-        <link rel="stylesheet" href="./portefolio IA (L3).css">
-        <script src="./portefolio IA (L3).js" defer></script>
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yonathan Meyer | Portfolio Informatique</title>
+    <link rel="stylesheet" href="./portafolio IA (L3).css">
+    <script src="./portafolio IA (L3).js"></script>
+</head>
+<body>
 
-    <body>
-        <section class="boite" id="header">
-            <h1>YONATHAN MEYER</h1>
-        </section>
+    <div class="portfolio-container">
 
-        <section class="boite" id="projets">
-            <h2>Mes Projets</h2>
-            <div class="grille_projets">
-                <article class="boite_projet">
-                    <div class="projet_header">
-                        <h3>Stage dans le service informatique de L'AP-HM</h3>
-                        <span class="projet_badge">Stage</span>
-                    </div>
-                    <p>Maintenance évolutive de d'une application interne de l'AH-HM : Remplacement d'une liste de référents codée en dure dans le code par un annuaire relié à la base de données : recherche instantanée et remplissage automatique de toutes les informations en temps réel, sans coupure de service.</p>
-                    <div class="project-langages">
-                        <span class="langage">STRUTS</span>
-                        <span class="langage">SQL</span>
-                        <span class="langage">BOOTSTRAP</span>
-                        <span class="langage">GIT</span>
-                    </div>           
-                </article>
-                <article class="boite_projet">
-                    <div class="projet_header">
-                        <h3>Reconnaissance d'Image (IA)</h3>
-                        <span class="projet_badge">Groupe (2 pers.)</span>
-                    </div>
-                    <p>Développement d'un logiciel de classification d'images capable de distinguer des paysages de plage d'autres environnements.</p>
-                    <div class="project-langages">      
-                        <span class="langage">Python</span>
-                        <span class="langage">scikit-learn (Python)</span>
-                        <span class="langage">Pandas (Python)</span>
-                        <span class="langage">PIL (Python)</span>
-                    </div>
-                </article>
-                <article class="boite_projet">
-                    <div class="projet_header">
-                        <h3>Recherche Immo (WEB)</h3>
-                        <span class="projet_badge">Individuel</span>
-                    </div>
-                    <p>Création complète d'un site web de recherche immobilière gérant à la fois la partie vitrine (Frontend) et la logique serveur/données (Backend) avec gestion des comptes pour les vendeurs et les acheteurs.</p>
-                    <div class="project-langages">
-                        <span class="langage">HTML</span>
-                        <span class="langage">CSS</span>
-                        <span class="langage">JavaScript</span>
-                        <span class="langage">Flask (Python)</span>
-                        <span class="langage">sqlite 3 (Python)</span>
-                    </div>           
-                </article>
-                <article class="boite_projet">
-                    <div class="projet_header">
-                        <h3>Logiciel de Mini-Jeux</h3>
-                        <span class="projet_badge">Groupe (3 pers.)</span>
-                    </div>
-                    <p>Participation à la rédaction du cahier des charges, conception de la base de données SQL et développement d'une application regroupant plusieurs mini-jeux.</p>
-                    <div class="project-langages">
-                        <span class="langage">Java</span>
-                        <span class="langage">SQL</span>
-                    </div>           
-                </article>
-                <article class="boite_projet">
-                    <div class="projet_header">
-                        <h3>Jeu de plateau (variante d’échecs)</h3>
-                        <span class="projet_badge">Groupe (5 pers.)</span>
-                    </div>
-                    <p>Développement complet d'une variante du jeu d'échecs (plateau et pièces repris, règles maison) en équipe depuis les visuels fournis, en suivant des évolutions cadrées façon client : backlog, répartition des tâches, Git et livraisons itératives</p>
-                    <div class="project-langages">
-                        <span class="langage">Java</span>
-                        <span class="langage">GIT</span>
-                    </div>           
-                </article>
-                <article class="boite_projet">
-                    <div class="projet_header">
-                        <h3>Création de 3 applications android avec IA</h3>
-                        <span class="projet_badge">Personnel</span>
-                    </div>
-                    <p>Développement de trois outils mobiles pensés pour mon quotidien : <strong>ADE</strong>, une application d'agenda permettant d'isoler son groupe, de suivre les mises à jour en direct, d'afficher les modifications et d'importer un emploi du temps via QR code, lien ou fichier ; <strong>CallFilter</strong>, une application Android de filtrage d'appels par préfixe, suffixe ou contenu ; et une adaptation de l'application open source <strong>Thunderbird</strong> ajoutant la séparation des catégories (Social, Promotions, Updates, Principal) à la manière de Gmail.</p>
-                    <div class="project-langages">
-                        <span class="langage">Kotlin</span>
-                    </div>           
-                </article>
-
-
+        <!-- Section Profil Principal -->
+        <header class="hero-section">
+            <h1>Yonathan Meyer</h1>
+            <p>Étudiant en Master 1 en Fiabilité et Sécurité Informatique (FSI) à Aix-Marseille Université</p>
+            <div class="contact-info">
+                <a href="mailto:yonathanmeyer5786@gmail.com"><span>📧</span> yonathanmeyer5786@gmail.com</a>
+                <span><span>📞</span> 07 49 33 96 22</span>
+                <span><span>📍</span> Marseille (13008)</span>
+                <a href="https://www.linkedin.com/in/yonathan-meyer" target="_blank" rel="noopener noreferrer" class="linkedin">
+                    <span class="icon-linkedin" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                            <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                        </svg>
+                    </span>
+                    https://www.linkedin.com/in/yonathan-meyer
+                </a>
             </div>
-        </section>
+        </header>
 
-        <section class="boite" id="competences">
-            <h2>Compétences</h2>
-            <ul>
-                <li>Framework & Web </li>
-                <ul>
-                    <li>Flask</li>
-                    <li>Struts</li>
-                    <li>Bootstrap</li>
-                </ul>            
-            </ul>
-            <ul>
-                <li>Langages de programmation</li>
-                <ul>
-                    <li>Java</li>
-                    <li>Python</li>
-                    <li>C</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>Kotlin</li>
-                    <li>GIT</li>
-                </ul>
-            </ul>
-            <ul>
-                <li>Bases de données & Systèmes</li>
-                <ul>
-                    <li>SQL</li>
-                    <li>Windows</li>
-                    <li>Ubuntu (Linux)</li>
-                </ul>
-            </ul>
-            <ul>
-                <li>Cryptographie</li>
-                <ul>
-                    <li>Chiffrement symétrique/asymétrique (AES, RSA)</li>
-                    <li>Hachage (SHA-256, SHA-512)</li>
-                    <li>Signatures numériques</li>
-                </ul>
-            </ul>
-            <ul>
-                <li>Réseaux</li>
-                <ul>
-                    Modèles OSI/TCP-IP
-                </ul>
-            </ul>
-        </section>
+        <!-- Contenu Principal -->
+        <main class="main-content">
 
+            <!-- Colonne de Gauche : Infos, Compétences, Formation -->
+            <aside class="sidebar-section">
 
-        <!-- Flèche vers le bas pour défiler vers les projets -->
-        <a class="down_arrow" href="#projets" aria-label="Défiler vers les projets">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M7 10l5 5 5-5" />
-            </svg>
-        </a>
+                <!-- Compétences Techniques -->
+                <section class="card">
+                    <h2>Compétences</h2>
+                    <ul class="skills-list">
+                        <li>
+                            <strong>Développement Web</strong>
+                            <span>HTML, CSS, JavaScript, Flask</span>
+                        </li>
+                        <li>
+                            <strong>Programmation & POO</strong>
+                            <span>Java, Python, C</span>
+                        </li>
+                        <li>
+                            <strong>Bases de données</strong>
+                            <span>SQL (SQLite)</span>
+                        </li>
+                        <li>
+                            <strong>Systèmes & Scripts</strong>
+                            <span>Linux (Ubuntu), Bash, Windows</span>
+                        </li>
+                    </ul>
+                </section>
 
+                <!-- Parcours Académique -->
+                <section class="card">
+                    <h2>Formation</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2025 - 2026</div>
+                            <div class="timeline-title">Licence 3 Informatique</div>
+                            <div class="timeline-location">AMU - Luminy (En cours)</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024 - 2025</div>
+                            <div class="timeline-title">Licence 2 Sciences - Accès Santé</div>
+                            <div class="timeline-location">AMU - Luminy</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2023 - 2024</div>
+                            <div class="timeline-title">Portail Descartes</div>
+                            <div class="timeline-location">AMU - Luminy</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2022 - 2023</div>
+                            <div class="timeline-title">PASS (Médecine / Dentaire)</div>
+                            <div class="timeline-location">Aix-Marseille Université</div>
+                        </div>
+                    </div>
+                </section>
 
-    </body>
+                <!-- Langues et Loisirs -->
+                <section class="card">
+                    <h2>Langues & Loisirs</h2>
+                    <ul class="skills-list">
+                        <li>
+                            <strong>Langues</strong>
+                            <span>Français (Maternelle), Anglais (B2)</span>
+                        </li>
+                        <li>
+                            <strong>Loisirs</strong>
+                            <span>Sports de combat, course à pied, réparation électronique</span>
+                        </li>
+                    </ul>
+                </section>
+
+            </aside>
+
+            <!-- Colonne de Droite : Projets Réalisés -->
+            <section class="projects-section">
+                <div class="card">
+                    <h2>Projets Réalisés & En cours</h2>
+                    <div class="project-grid">
+
+                        <!-- Projet 1: IA Reconnaissance d'image -->
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3 class="project-title">Reconnaissance d'Image (IA)</h3>
+                                <span class="project-badge">Groupe</span>
+                            </div>
+                            <p class="project-description">
+                                Développement d'un logiciel de classification d'images capable de distinguer des paysages de plage d'autres environnements.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Sklearn</span>
+                                <span class="tech-tag">Pandas</span>
+                            </div>
+                        </article>
+
+                        <!-- Projet 2: CRM -->
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3 class="project-title">Application CRM</h3>
+                                <span class="project-badge">Solo / En cours</span>
+                            </div>
+                            <p class="project-description">
+                                Conception d'un logiciel de Gestion de la Relation Client. Utilisation de l'orienté objet pour la maintenabilité et intégration de cryptage symétrique pour la sécurité des données.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">JSON</span>
+                            </div>
+                        </article>
+
+                        <!-- Projet 3: Recherche Immo -->
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3 class="project-title">Recherche Immo</h3>
+                                <span class="project-badge">Solo</span>
+                            </div>
+                            <p class="project-description">
+                                Création complète d'un site web de recherche immobilière gérant à la fois la partie vitrine (Frontend) et la logique serveur/données (Backend).
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Flask</span>
+                                <span class="tech-tag">SQLite3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML/CSS</span>
+                            </div>
+                        </article>
+
+                        <!-- Projet 4: Logiciel de mini-jeux -->
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3 class="project-title">Logiciel de Mini-Jeux</h3>
+                                <span class="project-badge">Groupe (3 pers.)</span>
+                            </div>
+                            <p class="project-description">
+                                Participation à la rédaction du cahier des charges, conception de la base de données SQL et développement d'une application regroupant plusieurs mini-jeux.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">SQL</span>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Pied de page -->
+        <footer>
+            <p>&copy; 2026 Yonathan Meyer - Tous droits réservés</p>
+        </footer>
+
+    </div>
+
+</body>
 </html>
