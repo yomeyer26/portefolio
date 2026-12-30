@@ -6,6 +6,8 @@
         <title>Portfolio IA (L3)</title>
         <link rel="stylesheet" href="./portefolio IA (L3).css">
         <script src="./portefolio IA (L3).js" defer></script>
+        <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
     </head>
 
     <body>
@@ -139,6 +141,18 @@
                 </ul>
             </ul>
         </section>
+
+        <section class="boite" id="contact">
+            <h2>Contact</h2>
+
+            <form id="contact-form"> <!--action="https://api.web3forms.com/submit" method="POST"-->
+                <!-- <input type="hidden" name="access_key" value="808cd54e-e028-47eb-849b-6b3e31f1d961"> -->
+                <input type="text" name="name" required>
+                <input type="email" name="email" required>
+                <textarea name="message" required></textarea>
+                <div class="cf-turnstile" data-sitekey="0x4AAAAAAHKMFPMvXBgFTBmr"></div>
+                <button type="submit">Submit</button>
+            </form>
 
 
         <!-- Flèche vers le bas pour défiler vers les projets -->

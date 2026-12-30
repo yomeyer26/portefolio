@@ -46,3 +46,19 @@ const observer = new IntersectionObserver(
 );
 
 boites.forEach((boite) => observer.observe(boite));
+
+//envoie formulaire de contact par worker
+  const form = document.getElementById("contact-form"); //recup le formulaire de contact
+
+  form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form)); //recup les données du formulaire
+
+      const res = await fetch("https://frosty-meadow-1323.fichedepass.workers.dev", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data), //envoyées au worker sous format JSON
+      });
+
+      alert(res.ok ? "Bien envoyé !" : "Erreur lors de l'envoi.");
+  });
