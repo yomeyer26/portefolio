@@ -42,10 +42,9 @@ const observer = new IntersectionObserver(
     rootMargin: '-40% 0px -40% 0px',
     threshold: 0,
   }
-    
 );
-
 boites.forEach((boite) => observer.observe(boite));
+
 
 //envoie formulaire de contact
 const form = document.getElementById("contact-form");
