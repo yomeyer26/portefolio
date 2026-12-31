@@ -49,6 +49,8 @@ boites.forEach((boite) => observer.observe(boite));
 
 //envoie formulaire de contact par worker
 const form = document.getElementById("contact-form");
+const ENDPOINT = "https://api.web3forms.com/submit";
+const ACCESS_KEY = "808cd54e-e028-47eb-849b-6b3e31f1d961";
 let isSubmitting = false;
 
 form.addEventListener("submit", async (e) => {
@@ -56,33 +58,23 @@ form.addEventListener("submit", async (e) => {
   if (isSubmitting) return;
 
   const formData = new FormData(form);
-  const name = String(formData.get("name") || "").trim();
-  const email = String(formData.get("email") || "").trim();
-  const message = String(formData.get("message") || "").trim();
-  const turnstileToken = String(formData.get("cf-turnstile-response") || "").trim();
-
-  if (!turnstileToken) {
-    alert("Valide le CAPTCHA avant d'envoyer.");
-    return;
-  }
+  formData.append("access_key", ACCESS_KEY);
+  formData.append("subject", `Nouveau message de ${formData.get("name") || formData.get("email") || "visiteur"}`);
 
   isSubmitting = true;
   try {
-    const res = await fetch("https://frosty-meadow-1323.fichedepass.workers.dev", {
+    const res = await fetch(ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, email, message, turnstileToken }),
+      body: formData,
     });
 
     const data = await res.json().catch(() => ({}));
 
-    if (res.ok) {
+    if (res.ok && data.success) {
       alert("Envoyé !");
       form.reset();
-      window.turnstile?.reset();
     } else {
-      alert(data.error || data.message || `Erreur ${res.status}`);
-      window.turnstile?.reset();
+      alert(data.message || `Erreur ${res.status}`);
     }
   } finally {
     isSubmitting = false;
