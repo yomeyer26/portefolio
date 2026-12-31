@@ -47,7 +47,7 @@ const observer = new IntersectionObserver(
 
 boites.forEach((boite) => observer.observe(boite));
 
-//envoie formulaire de contact par worker
+//envoie formulaire de contact
 const form = document.getElementById("contact-form");
 const ENDPOINT = "https://api.web3forms.com/submit";
 const ACCESS_KEY = "808cd54e-e028-47eb-849b-6b3e31f1d961";
@@ -74,7 +74,7 @@ form.addEventListener("submit", async (e) => {
       alert("Envoyé !");
       form.reset();
     } else {
-      alert(data.message || `Erreur ${res.status}`);
+      alert(`Erreur lors de l'envoi du formulaire : ${data.message || "erreur inconnue"}`);
     }
   } finally {
     isSubmitting = false;
